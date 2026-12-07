@@ -117,6 +117,9 @@ streamlit run app.py
 - Evaluating models using precision, recall, F1-score and confusion matrix.
 - Building and deploying a machine learning application.
 
+## Streamlit URL:
+https://sms-spam-detector-deepika.streamlit.app/
+
 ## 👩‍💻 Author
 
 Deepika
